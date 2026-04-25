@@ -1,10 +1,9 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { resumeData } from "@/data/resume";
 
 const Preloader = ({ onComplete }: { onComplete: () => void }) => {
   const [isExiting, setIsExiting] = useState(false);
-  const name = resumeData.name.toUpperCase();
+  const name = "CHANDANA LINGALA";
   const letters = name.split("");
 
   useEffect(() => {
