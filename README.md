@@ -1,73 +1,91 @@
-# Welcome to your ravinderababubejjanki project
+Welcome to my project repository, 
 
-## Project info
+I'm chandana Lingala! This project showcases my work in Artificial Intelligence, Machine Learning, and Generative AI, focusing on building scalable, real-world applications using modern tools and frameworks.
 
-**URL**: https://ravinderababubejjanki.dev/projects/REPLACE_WITH_PROJECT_ID
+👨‍💻 About Me
 
-## How can I edit this code?
+I am an AI/ML Engineer with hands-on experience in building LLM-powered systems, RAG pipelines, and real-time ML applications. I specialize in developing intelligent workflows using Python, FastAPI, and modern AI frameworks to solve real-world problems.
 
-There are several ways of editing your application.
+🔹 Strong in Generative AI & Large Language Models (LLMs)
+🔹 Experience with Retrieval-Augmented Generation (RAG) systems
+🔹 Skilled in NLP, Semantic Search, and Vector Databases
+🔹 Built scalable ML pipelines and real-time inference systems
+🧠 Key Features of This Project
+⚡ AI-powered applications using LLMs and NLP
+🔍 Semantic search with vector databases (FAISS, ChromaDB)
+🔗 REST API development using FastAPI & Flask
+📊 Real-time data processing and intelligent workflows
+🤖 Context-aware chatbot systems
+📈 Scalable ML pipelines with production-ready deployment
+🛠️ Tech Stack
+👨‍💻 Programming & Backend
+Python
+FastAPI
+Flask
+REST APIs
+🤖 AI / ML / GenAI
+Machine Learning & Deep Learning
+Natural Language Processing (NLP)
+Large Language Models (LLMs)
+Retrieval-Augmented Generation (RAG)
+Prompt Engineering
+📦 Libraries & Frameworks
+PyTorch
+TensorFlow
+Scikit-learn
+Hugging Face Transformers
+🧩 Vector Databases
+FAISS
+ChromaDB
+☁️ Cloud & DevOps
+AWS (EC2, S3)
+Docker
+Kubernetes
+CI/CD Pipelines
+📂 Projects Included
+🏥 Microservices-Based Healthcare Monitoring System
+Built using FastAPI + Docker microservices
+Real-time patient data processing and alert system
+Reduced response time for critical conditions
+🤖 AI Chatbot Application
+Context-aware chatbot using NLP + RAG architecture
+Integrated FAISS & ChromaDB for semantic retrieval
+Improved response accuracy and reduced irrelevant outputs
+🎥 YouTube Video Summarizer
+Automated video summarization using LLMs
+Chunk-based transcript processing for large inputs
+Reduced manual review effort significantly
+🎯 Career Assist (AI-Based Recommendation System)
+Personalized career recommendations using ML
+Resume parsing and skill-based job matching
+Improved recommendation accuracy
+⚙️ Getting Started
 
-**Use ravinderababubejjanki**
+Follow these steps to run the project locally:
 
-Simply visit the [ravinderababubejjanki Project](https://ravinderababubejjanki/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
-
-Changes made via ravinderababubejjanki will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in ravinderababubejjanki.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
+# Clone the repository
 git clone <YOUR_GIT_URL>
 
-# Step 2: Navigate to the project directory.
+# Navigate to project folder
 cd <YOUR_PROJECT_NAME>
 
-# Step 3: Install the necessary dependencies.
-npm i
+# Install dependencies
+npm install
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# Run the development server
 npm run dev
-```
+🚀 Deployment
 
-**Edit a file directly in GitHub**
+You can deploy this project easily using your preferred platform.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [ravinderababubejjanki](https://ravinderababubejjanki.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my ravinderababubejjanki project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.ravinderababubejjanki.dev/features/custom-domain#custom-domain)
+Build optimized frontend using Vite
+Deploy backend APIs using cloud platforms like AWS / Render
+📈 What This Project Demonstrates
+Building end-to-end AI systems
+Designing scalable ML pipelines
+Working with LLMs in production
+Creating real-world business solutions using AI
+📬 Contact
+📧 Email: chandanalingala04@gmail.com
+💼 LinkedIn: Add your link here
+💻 GitHub: Add your link here
