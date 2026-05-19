@@ -63,21 +63,6 @@ Improved recommendation accuracy
 
 Follow these steps to run the project locally:
 
-# Clone the repository
-git clone <YOUR_GIT_URL>
-
-# Navigate to project folder
-cd <YOUR_PROJECT_NAME>
-
-# Install dependencies
-npm install
-
-# Run the development server
-npm run dev
-🚀 Deployment
-
-You can deploy this project easily using your preferred platform.
-
 Build optimized frontend using Vite
 Deploy backend APIs using cloud platforms like AWS / Render
 📈 What This Project Demonstrates
